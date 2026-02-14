@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "PrintConnect",
+    "slug": "printconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "printconnect",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}

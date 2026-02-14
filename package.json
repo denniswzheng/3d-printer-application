@@ -1,0 +1,17 @@
+{
+  "name": "printconnect",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter @printconnect/api dev",
+    "dev:web": "pnpm --filter @printconnect/web dev",
+    "dev:mobile": "pnpm --filter @printconnect/mobile start",
+    "build:shared": "pnpm --filter @printconnect/shared build",
+    "build:api": "pnpm --filter @printconnect/api build",
+    "build:web": "pnpm --filter @printconnect/web build",
+    "db:migrate": "pnpm --filter @printconnect/api db:migrate",
+    "db:seed": "pnpm --filter @printconnect/api db:seed"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
